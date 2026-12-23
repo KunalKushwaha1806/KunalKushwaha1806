@@ -32,10 +32,7 @@ currently_building:
 principle: "Ship useful systems, measure them, and improve them."
 ```
 
-<details open>
-<summary><b>🚀 Featured work</b></summary>
-
-<br>
+## 🚀 Featured Work
 
 | Project | What it does | Technology |
 |:--|:--|:--|
@@ -47,12 +44,7 @@ principle: "Ship useful systems, measure them, and improve them."
 | [**TaskFlow**](https://taskflow-production-85ea.up.railway.app) | Collaborative task platform with role-based projects, Kanban tracking, and workload analytics | React, Node.js, Express, SQLite, JWT |
 | [**WebScour**](https://webscour.vercel.app) | Distributed web crawler foundation for a search-engine pipeline | Python, RabbitMQ, BeautifulSoup, SQLite |
 
-</details>
-
-<details>
-<summary><b>🧰 Technology toolkit</b></summary>
-
-<br>
+## 🧰 Technology Toolkit
 
 <div align="center">
 
@@ -70,43 +62,35 @@ principle: "Ship useful systems, measure them, and improve them."
 
 </div>
 
-</details>
-
-<details>
-<summary><b>🏆 Recent highlights</b></summary>
-
-<br>
+## 🏆 Highlights & Certifications
 
 - Built a **policy-bounded autonomous revenue recovery system** with 224 automated tests
 - Advanced to the **Empresario '25 Semi-Finals** at IIT Kharagpur
 - Built a legal RAG system spanning 395 constitutional articles and 1,390+ Indian law sections
-- Completed the **Machine Learning Specialization** from DeepLearning.AI and Coursera
-- Working as a **Python Developer Intern** at Infosys Springboard
+- **Machine Learning Specialization** — DeepLearning.AI / Coursera
+- **AWS Cloud Practitioner Essentials** — Amazon Web Services
+- **Career Essentials in Generative AI** — Microsoft / LinkedIn
+- **Python (Basic)** — HackerRank
+- **Agile Scrum in Practice** — Infosys Springboard
 
-</details>
-
-<details>
-<summary><b>🎓 Certifications</b></summary>
-
-<br>
-
-- Machine Learning Specialization — DeepLearning.AI / Coursera
-- AWS Cloud Practitioner Essentials — Amazon Web Services
-- Career Essentials in Generative AI — Microsoft / LinkedIn
-- Supervised and Advanced Learning Algorithms — DeepLearning.AI
-- Python (Basic) — HackerRank
-- Agile Scrum in Practice — Infosys Springboard
-
-</details>
-
-## 📊 GitHub activity
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=KunalKushwaha1806&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github&bg_color=0d1117&title_color=a855f7&icon_color=ec4899&text_color=ffffff" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=KunalKushwaha1806&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&bg_color=0d1117&title_color=a855f7&icon_color=ec4899&text_color=ffffff" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KunalKushwaha1806&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a855f7&text_color=ffffff" />
 
+<br>
+
 <img src="https://streak-stats.demolab.com?user=KunalKushwaha1806&theme=tokyonight-duo&hide_border=true&background=0d1117&stroke=a855f7&ring=a855f7&fire=ec4899&currStreakLabel=a855f7&sideLabels=a855f7" />
+
+<br>
+
+<img src="https://ghchart.rshah.org/a855f7/KunalKushwaha1806" alt="Kunal's GitHub contribution chart" />
+
+<br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=KunalKushwaha1806&theme=tokyo-night&bg_color=0d1117&color=a855f7&line=a855f7&point=ec4899&area=true&hide_border=true" alt="Kunal's GitHub contribution graph" />
 
 </div>
 
@@ -115,14 +99,6 @@ principle: "Ship useful systems, measure them, and improve them."
 <div align="center">
 
 [![LeetCode Stats](https://leetcard.jacoblin.cool/Kunalkushwaha1806?theme=dark&font=baloo&ext=heatmap&border=0&radius=10)](https://leetcode.com/u/Kunalkushwaha1806)
-
-</div>
-
-## 🔥 Contribution activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=KunalKushwaha1806&theme=tokyo-night&bg_color=0d1117&color=a855f7&line=a855f7&point=ec4899&area=true&hide_border=true" />
 
 </div>
 
